@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="81954b47-3788-4ce1-859e-cbb895ccba43" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;carlopolancos&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/carlopolancos/PW1-playwright-java-starter.git&quot;,
+    &quot;accountId&quot;: &quot;df2eb214-de18-4964-bcab-15295e7e3956&quot;
+  }
+}</component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="36xW7I2fwohV9eTZGYdI9YWnCmi" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.ApiRequestContext.pureHttp.executor": "Run",
+    "JUnit.Inspector.traceViewerFailingTestDemo.executor": "Run",
+    "JUnit.MixedE2ETests.workWithNewlyCreatedRepo.executor": "Run",
+    "JUnit.PrintTrafficDemo.assertTrafficChallenge.executor": "Run",
+    "JUnit.PrintTrafficDemo.assertTrafficChallenge0.executor": "Run",
+    "JUnit.PrintTrafficDemo.assertTrafficDemo.executor": "Run",
+    "JUnit.PrintTrafficDemo.executor": "Run",
+    "JUnit.PrintTrafficDemo.printTrafficDemo.executor": "Run",
+    "JUnit.RequestResponseOverview.requestApiDemo.executor": "Run",
+    "JUnit.RequestResponseOverview.responseApiDemo.executor": "Run",
+    "JUnit.RouteAbort.routeAbort.executor": "Run",
+    "JUnit.RouteDemo.routeFulfill.executor": "Run",
+    "JUnit.TraceViewer.traceViewerDemo.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.4643678"
+  }
+}]]></component>
+  <component name="RunManager" selected="JUnit.Inspector.traceViewerFailingTestDemo">
+    <configuration name="Inspector.traceViewerFailingTestDemo" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="playwright-java-starter0" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.pw.m9.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.pw.m9" />
+      <option name="MAIN_CLASS_NAME" value="com.pw.m9.Inspector" />
+      <option name="METHOD_NAME" value="traceViewerFailingTestDemo(com.microsoft.playwright.Playwright)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MixedE2ETests.workWithNewlyCreatedRepo" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="playwright-java-starter0" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.pw.m8.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.pw.m8" />
+      <option name="MAIN_CLASS_NAME" value="com.pw.m8.MixedE2ETests" />
+      <option name="METHOD_NAME" value="workWithNewlyCreatedRepo(com.microsoft.playwright.Page)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RouteAbort.routeAbort" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="playwright-java-starter0" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.pw.m8.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.pw.m8" />
+      <option name="MAIN_CLASS_NAME" value="com.pw.m8.RouteAbort" />
+      <option name="METHOD_NAME" value="routeAbort(com.microsoft.playwright.Page,com.microsoft.playwright.Browser)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RouteDemo.routeFulfill" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="playwright-java-starter0" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.pw.m8.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.pw.m8" />
+      <option name="MAIN_CLASS_NAME" value="com.pw.m8.RouteDemo" />
+      <option name="METHOD_NAME" value="routeFulfill(com.microsoft.playwright.Page)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TraceViewer.traceViewerDemo" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="playwright-java-starter0" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.pw.m9.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.pw.m9" />
+      <option name="MAIN_CLASS_NAME" value="com.pw.m9.TraceViewer" />
+      <option name="METHOD_NAME" value="traceViewerDemo" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.Inspector.traceViewerFailingTestDemo" />
+        <item itemvalue="JUnit.TraceViewer.traceViewerDemo" />
+        <item itemvalue="JUnit.RouteDemo.routeFulfill" />
+        <item itemvalue="JUnit.RouteAbort.routeAbort" />
+        <item itemvalue="JUnit.MixedE2ETests.workWithNewlyCreatedRepo" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="81954b47-3788-4ce1-859e-cbb895ccba43" name="Changes" comment="" />
+      <created>1765948538471</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1765948538471</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName=".env" />
+  </component>
+</project>
