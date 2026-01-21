@@ -4,7 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="81954b47-3788-4ce1-859e-cbb895ccba43" name="Changes" comment="" />
+    <list default="true" id="81954b47-3788-4ce1-859e-cbb895ccba43" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/chromium.png" beforeDir="false" afterPath="$PROJECT_DIR$/chromium.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/firefox.png" beforeDir="false" afterPath="$PROJECT_DIR$/firefox.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/webkit.png" beforeDir="false" afterPath="$PROJECT_DIR$/webkit.png" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -46,6 +51,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "JUnit.ApiRequestContext.pureHttp.executor": "Run",
+    "JUnit.BrowserSupport.browserSupport.executor": "Run",
     "JUnit.Inspector.traceViewerFailingTestDemo.executor": "Run",
     "JUnit.MixedE2ETests.workWithNewlyCreatedRepo.executor": "Run",
     "JUnit.PrintTrafficDemo.assertTrafficChallenge.executor": "Run",
@@ -58,19 +64,37 @@
     "JUnit.RouteAbort.routeAbort.executor": "Run",
     "JUnit.RouteDemo.routeFulfill.executor": "Run",
     "JUnit.TraceViewer.traceViewerDemo.executor": "Run",
+    "JUnit.com.pw.m3 in playwright-java-starter0.executor": "Run",
+    "JUnit.com.pw.m4 in playwright-java-starter0.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.4643678"
   }
 }]]></component>
-  <component name="RunManager" selected="JUnit.Inspector.traceViewerFailingTestDemo">
+  <component name="RunManager" selected="JUnit.com.pw.m4 in playwright-java-starter0">
+    <configuration name="BrowserSupport.browserSupport" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="playwright-java-starter0" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.pw.m2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.pw.m2" />
+      <option name="MAIN_CLASS_NAME" value="com.pw.m2.BrowserSupport" />
+      <option name="METHOD_NAME" value="browserSupport" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Inspector.traceViewerFailingTestDemo" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="playwright-java-starter0" />
       <extension name="coverage">
@@ -82,54 +106,6 @@
       <option name="PACKAGE_NAME" value="com.pw.m9" />
       <option name="MAIN_CLASS_NAME" value="com.pw.m9.Inspector" />
       <option name="METHOD_NAME" value="traceViewerFailingTestDemo(com.microsoft.playwright.Playwright)" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="MixedE2ETests.workWithNewlyCreatedRepo" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="playwright-java-starter0" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.pw.m8.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="com.pw.m8" />
-      <option name="MAIN_CLASS_NAME" value="com.pw.m8.MixedE2ETests" />
-      <option name="METHOD_NAME" value="workWithNewlyCreatedRepo(com.microsoft.playwright.Page)" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="RouteAbort.routeAbort" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="playwright-java-starter0" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.pw.m8.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="com.pw.m8" />
-      <option name="MAIN_CLASS_NAME" value="com.pw.m8.RouteAbort" />
-      <option name="METHOD_NAME" value="routeAbort(com.microsoft.playwright.Page,com.microsoft.playwright.Browser)" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="RouteDemo.routeFulfill" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="playwright-java-starter0" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.pw.m8.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="com.pw.m8" />
-      <option name="MAIN_CLASS_NAME" value="com.pw.m8.RouteDemo" />
-      <option name="METHOD_NAME" value="routeFulfill(com.microsoft.playwright.Page)" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -151,13 +127,41 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="com.pw.m3 in playwright-java-starter0" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="playwright-java-starter0" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.pw.m3.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.pw.m3" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="com.pw.m4 in playwright-java-starter0" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="playwright-java-starter0" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.pw.m4.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.pw.m4" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.com.pw.m4 in playwright-java-starter0" />
+        <item itemvalue="JUnit.com.pw.m3 in playwright-java-starter0" />
+        <item itemvalue="JUnit.BrowserSupport.browserSupport" />
         <item itemvalue="JUnit.Inspector.traceViewerFailingTestDemo" />
         <item itemvalue="JUnit.TraceViewer.traceViewerDemo" />
-        <item itemvalue="JUnit.RouteDemo.routeFulfill" />
-        <item itemvalue="JUnit.RouteAbort.routeAbort" />
-        <item itemvalue="JUnit.MixedE2ETests.workWithNewlyCreatedRepo" />
       </list>
     </recent_temporary>
   </component>
